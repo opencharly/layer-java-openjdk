@@ -53,8 +53,7 @@ echo "$JAVA_HOME"  # /usr/lib/jvm/charly-jdk21
 - `charly.yml` — the `java-openjdk:` candy entity: the `env:`/`path_append:`
   wiring, the per-distro `distro:` package arms, the `run:` symlink step, and
   the `check:` assertions. No `skill:` entity yet.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
